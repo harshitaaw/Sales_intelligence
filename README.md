@@ -4,7 +4,7 @@ A retail sales analytics project based on the UCI Online Retail transaction data
 
 ## Project setup
 
-The project expects the original Excel dataset at `data/raw/Online Retail.xlsx`. Keep the source file unchanged; it is excluded from Git by `.gitignore`.
+The project keeps the original Excel dataset at `data/raw/Online Retail.xlsx` and loads the cleaned workbook from `data/processed/Online Retail - cleaned.xlsx`. Keep the source file unchanged; raw data is excluded from Git by `.gitignore`.
 
 Install dependencies from the project root:
 
@@ -26,10 +26,11 @@ Run the current profiling script:
 
 ## Current status
 
-- The raw dataset is in `data/raw/`.
-- A reusable loader validates the expected columns and parses `InvoiceDate`.
+- The raw dataset is in `data/raw/`; the cleaned working copy is in `data/processed/`.
+- A reusable loader reads the cleaned workbook, validates the expected columns, and parses `InvoiceDate`.
+- The cleaned workbook has 536,641 rows and no exact duplicate rows. `TransactionType` is populated (526,054 Sale, 9,251 Cancellation, 1,336 Return); 2,512 rows are flagged for price review.
 - `main.py` prints a basic data profile.
-- Cleaning, analysis, modelling, dashboard pages, and tests are planned next.
+- EDA, modelling, dashboard pages, and tests are planned next.
 
 ## Analytical note
 

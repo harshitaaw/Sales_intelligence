@@ -9,6 +9,7 @@ PROCESSED_DATA_DIR = DATA_DIR / "processed"
 INTERIM_DATA_DIR = DATA_DIR / "interim"
 
 DATASET_PATH = RAW_DATA_DIR / "Online Retail.xlsx"
+PROCESSED_DATASET_PATH = PROCESSED_DATA_DIR / "Online Retail - cleaned.xlsx"
 
 MODEL_DIR = BASE_DIR / "models"
 REPORT_DIR = BASE_DIR / "reports"
