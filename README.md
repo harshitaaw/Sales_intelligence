@@ -30,7 +30,7 @@ Run the current profiling script:
 - A reusable loader reads the cleaned workbook, validates the expected columns, and parses `InvoiceDate`.
 - The cleaned workbook has 536,641 rows and no exact duplicate rows. `TransactionType` is populated (526,054 Sale, 9,251 Cancellation, 1,336 Return); 2,512 rows are flagged for price review.
 - `main.py` prints a basic data profile.
-- EDA, modelling, dashboard pages, and tests are planned next.
+- EDA now exports chronologically sorted monthly sales summaries and creates 3D KPI charts for revenue, quantity, and orders, with average revenue per order shown by color. Modelling, dashboard pages, and tests are planned next.
 
 ## Analytical note
 
